@@ -1,0 +1,1 @@
+Ici nous mettrons nos choix de stack technique.
